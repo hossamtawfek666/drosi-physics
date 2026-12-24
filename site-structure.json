@@ -1,0 +1,425 @@
+{
+  "site": "فيزياء - د. كيرلس - الشهر الرابع",
+  "teacher": "د.كيرلس",
+  "month": "الشهر الرابع",
+  "source_platform": "دروسك",
+  "encoding": "300p 534x300 h264 CRF19 AAC64k faststart; YouTube kept original",
+  "lessons": [
+    {
+      "code": "L17",
+      "title": "المحاضرة ( 17 ) : عزم الإزدواج & عزم ثنائى القطب",
+      "parts": [
+        {
+          "n": 1,
+          "title": "مقدمة مقدار و أتجاه ( عزم الإزدواج )",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L17_P01_300p.mp4",
+          "bytes": 134332158,
+          "duration_s": 2684.537,
+          "note": null
+        },
+        {
+          "n": 2,
+          "title": "شرح ( عزم ثنائى القطب )",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L17_P02_300p.mp4",
+          "bytes": 153722825,
+          "duration_s": 3279.374,
+          "note": null
+        },
+        {
+          "n": 3,
+          "title": "شرح وحل فكرة ( 2 ) & ( 3 )",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "unavailable-at-source",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": "المصدر مش متاح - vidmoly 503"
+        },
+        {
+          "n": 4,
+          "title": "حل كتاب الدكتور",
+          "source": "youtube",
+          "youtube_id": "_ql6u_nXjl0",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 5,
+          "title": "حل كتاب الأمتحان",
+          "source": "youtube",
+          "youtube_id": "yY1e_qyEug8",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "code": "L18",
+      "title": "المحاضرة (18) الجلفانوميتر",
+      "parts": [
+        {
+          "n": 1,
+          "title": "حل بنك الاسئلة الجلفانومتر",
+          "source": "youtube",
+          "youtube_id": "BCUXoTWE9jk",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 2,
+          "title": "حل كتاب الامتحان الجلفانومتر",
+          "source": "youtube",
+          "youtube_id": "GU0wZDnlnAs",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 3,
+          "title": "شرح الجلفانومتر نظري",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L18_P03_300p.mp4",
+          "bytes": 246207364,
+          "duration_s": 3439.989,
+          "note": null
+        },
+        {
+          "n": 4,
+          "title": "باقي افكار الجلفانومتر",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "retry-later",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": "CDN node 403"
+        }
+      ]
+    },
+    {
+      "code": "L19",
+      "title": "المحاضرة (19): الاميتر",
+      "parts": [
+        {
+          "n": 1,
+          "title": "الاميتر ( شرح : التركيب & القوانين & فكرة 1والحل عليها )",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L19_P01_300p.mp4",
+          "bytes": 210118135,
+          "duration_s": 3447.188,
+          "note": null
+        },
+        {
+          "n": 2,
+          "title": "حل على القواني & شرح وحل فكرة (2 &3 )",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L19_P02_300p.mp4",
+          "bytes": 131713758,
+          "duration_s": 2712.555,
+          "note": null
+        },
+        {
+          "n": 3,
+          "title": "بنك اسئلة كتاب الدكتور (الاميتر)",
+          "source": "youtube",
+          "youtube_id": "jK-iGKayFbM",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 4,
+          "title": "حل كتاب الامتحان اميتر",
+          "source": "youtube",
+          "youtube_id": "giFbRJNNfAI",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "code": "L20",
+      "title": "المحاضرة (20): الفولتميتر",
+      "parts": [
+        {
+          "n": 1,
+          "title": "شرح الفولتمتر (تركيب & قوانين)",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L20_P01_300p.mp4",
+          "bytes": 132148202,
+          "duration_s": 2557.712,
+          "note": null
+        },
+        {
+          "n": 2,
+          "title": "تابع باقي افكار الفولتميتر",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L20_P02_300p.mp4",
+          "bytes": 65350041,
+          "duration_s": 1408.891,
+          "note": null
+        },
+        {
+          "n": 3,
+          "title": "حل بنك اسئلة كتاب الدكتور",
+          "source": "youtube",
+          "youtube_id": "iVaqKllEsTI",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 4,
+          "title": "حل كتاب الأمتحان ( الفولتميتر )",
+          "source": "youtube",
+          "youtube_id": "kpfz1YqQknA",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "code": "L21",
+      "title": "المحاضرة (21): الأوميتر",
+      "parts": [
+        {
+          "n": 1,
+          "title": "حل بنك الاسئلة الجزء الاول",
+          "source": "youtube",
+          "youtube_id": "O9r1M78INss",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 2,
+          "title": "شرح تركيب الاوميتر وفكرة عمله",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L21_P02_300p.mp4",
+          "bytes": 131394245,
+          "duration_s": 2555.522,
+          "note": null
+        },
+        {
+          "n": 3,
+          "title": "الحل بالقانون السحري وتدريج الاوميتر",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_L21_P03_300p.mp4",
+          "bytes": 194561544,
+          "duration_s": 4292.522,
+          "note": null
+        },
+        {
+          "n": 4,
+          "title": "حل افكار المتفوقين",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "unavailable-at-source",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": "المصدر مش متاح - vidmoly 404"
+        },
+        {
+          "n": 5,
+          "title": "حل بنك الاسئلة الجزء الثانى",
+          "source": "youtube",
+          "youtube_id": "pLXAkemqdWQ",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 6,
+          "title": "حل كتاب الامتحان (اوميتر)",
+          "source": "youtube",
+          "youtube_id": "LlIj8Ekftpo",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "code": "CAMP1",
+      "title": "(معسكر نصف الكهربية) اليوم الأول: الفصل الأول كاملاً",
+      "parts": [
+        {
+          "n": 1,
+          "title": "تفاصيل اليوم الاول معسكر نصف الكهربية",
+          "source": "youtube",
+          "youtube_id": "bchRQSwrd9c",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 2,
+          "title": "مراجعة الفصل الاول (شرح وحل وافكار)",
+          "source": "youtube",
+          "youtube_id": "Thn_XqJOVZk",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 3,
+          "title": "حل (كتاب المعسكر) الدرس الاول الفصل الأول",
+          "source": "youtube",
+          "youtube_id": "_6_qZdz4a8o",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 4,
+          "title": "حل (كتاب المعسكر)الدرس الثانى الفصل الأول",
+          "source": "youtube",
+          "youtube_id": "98xt-vUMw1o",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 5,
+          "title": "حل (كتاب المعسكر) الدرس الثالث الفصل الأول",
+          "source": "youtube",
+          "youtube_id": "uuqCvwZnPG0",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 6,
+          "title": "حل (كتاب المعسكر) الدرس الرابع الفصل الأول",
+          "source": "youtube",
+          "youtube_id": "nEhzU88UrYg",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        }
+      ]
+    },
+    {
+      "code": "CAMP2",
+      "title": "(معسكر نصف الكهربية ) اليوم الثانى الفصل الثانى كاملا",
+      "parts": [
+        {
+          "n": 1,
+          "title": "مراجعة الفصل الثاني (شرح وحل وافكار)",
+          "source": "youtube",
+          "youtube_id": "AFoFQwYocMQ",
+          "status": "youtube-embedded",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": null
+        },
+        {
+          "n": 2,
+          "title": "حل (كتاب المعسكر) الدرس الاول الفصل الثانى",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "retry-later",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": "CDN node prx-1331-ant-q 403"
+        },
+        {
+          "n": 3,
+          "title": "حل (كتاب المعسكر) الدرس الثانى الفصل الثانى",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "retry-later",
+          "file": null,
+          "bytes": null,
+          "duration_s": null,
+          "note": "CDN node prx-1331-ant-q 403"
+        },
+        {
+          "n": 4,
+          "title": "حل (كتاب المعسكر) الدرس الثالث الفصل الثانى",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_CAMP2_P04_300p.mp4",
+          "bytes": 263769674,
+          "duration_s": 6819.521,
+          "note": null
+        },
+        {
+          "n": 5,
+          "title": "حل (كتاب المعسكر) الدرس الرابع الفصل الثانى",
+          "source": "dorosak",
+          "youtube_id": null,
+          "status": "hosted",
+          "file": "M4_CAMP2_P05_300p.mp4",
+          "bytes": 315217051,
+          "duration_s": 6934.103,
+          "note": null
+        }
+      ]
+    }
+  ]
+}
