@@ -392,11 +392,11 @@
           "title": "حل (كتاب المعسكر) الدرس الاول الفصل الثانى",
           "source": "dorosak",
           "youtube_id": null,
-          "status": "retry-later",
-          "file": null,
-          "bytes": null,
-          "duration_s": null,
-          "note": "CDN node prx-1331-ant-q 403"
+          "status": "hosted",
+          "file": "M4_CAMP2_P02_300p.mp4",
+          "bytes": 174801580,
+          "duration_s": 3651.908,
+          "note": null
         },
         {
           "n": 3,
