@@ -403,11 +403,11 @@
           "title": "حل (كتاب المعسكر) الدرس الثانى الفصل الثانى",
           "source": "dorosak",
           "youtube_id": null,
-          "status": "retry-later",
-          "file": null,
-          "bytes": null,
-          "duration_s": null,
-          "note": "CDN node prx-1331-ant-q 403"
+          "status": "hosted",
+          "file": "M4_CAMP2_P03_300p.mp4",
+          "bytes": 307796012,
+          "duration_s": 6640.604,
+          "note": null
         },
         {
           "n": 4,
